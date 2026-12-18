@@ -1,0 +1,6 @@
+{
+  "name": "Đế Vương Chi Lộ",
+  "description": "Game mô phỏng triều đại Trung Hoa có chiều sâu: chính điện 2.5D, thiết triều lục bộ, quan lại, hồ sơ nhân vật và hệ thống thời gian xác định.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
